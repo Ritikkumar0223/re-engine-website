@@ -72,7 +72,7 @@ window.SITE_CONFIG = {
       price: "₹65,000",
       originalPrice: "₹78,000",
       warranty: "17% OFF",
-      image: "assets/prod-workstation.jpg",
+      image: "assets/products/HL-1500-CUT.jpg",
       shortSpec: "1500W Fiber Laser Cutting · Dual-Temp Cooling",
       description: "Industrial HanLi water chiller designed for 1500W fiber laser cutting machines, providing stable dual-circuit cooling for both the laser source and cutting head.",
       specs: [
@@ -92,7 +92,7 @@ window.SITE_CONFIG = {
       price: "₹75,000",
       originalPrice: "₹90,000",
       warranty: "17% OFF",
-      image: "assets/prod-workstation.jpg",
+      image: "assets/products/HL-2000-QG2.jpg",
       shortSpec: "Model HL-2000-QG2-2 · 2000W Fiber Cutting",
       description: "High-efficiency HanLi HL-2000-QG2-2 dual-circuit chiller built for 2000W fiber laser cutting systems with intelligent temperature control and built-in alarms.",
       specs: [
@@ -112,7 +112,7 @@ window.SITE_CONFIG = {
       price: "₹78,000",
       originalPrice: "₹93,600",
       warranty: "17% OFF",
-      image: "assets/prod-workstation.jpg",
+      image: "assets/products/HL-3000-QG2.jpg",
       shortSpec: "Model HL-3000-QG2-2 · 3000W Fiber Cutting",
       description: "Heavy-duty HanLi HL-3000-QG2-2 industrial chiller engineered for 3kW fiber laser cutting setups requiring reliable 24/7 thermal stability.",
       specs: [
@@ -132,7 +132,7 @@ window.SITE_CONFIG = {
       price: "₹1,35,000",
       originalPrice: "₹1,66,000",
       warranty: "19% OFF",
-      image: "assets/prod-workstation.jpg",
+      image: "assets/products/HL-6000-QG2.jpg",
       shortSpec: "Model HL-6000-QG2 · 6000W High-Power Cutting",
       description: "High-capacity HanLi HL-6000-QG2 industrial chiller built for 6kW fiber laser cutting machines with robust refrigeration compressor and flow monitoring.",
       specs: [
@@ -152,7 +152,7 @@ window.SITE_CONFIG = {
       price: "₹58,000",
       originalPrice: "₹69,200",
       warranty: "16% OFF",
-      image: "assets/prod-workstation.jpg",
+      image: "assets/products/SCHYTJ-1500.jpg",
       shortSpec: "Model SCHYTJ-1500 · Handheld Laser Welding",
       description: "Compact HanLi SCHYTJ-1500 industrial chiller specifically sized for 1500W handheld fiber laser welding and cleaning machines.",
       specs: [
@@ -172,7 +172,7 @@ window.SITE_CONFIG = {
       price: "₹65,000",
       originalPrice: "₹76,400",
       warranty: "15% OFF",
-      image: "assets/prod-workstation.jpg",
+      image: "assets/products/SCHYTJ-2000.jpg",
       shortSpec: "Model SCHYTJ-2000 · 2000W Laser Welding",
       description: "Dedicated HanLi SCHYTJ-2000 water chiller engineered for 2000W handheld fiber laser welding systems requiring steady cooling under continuous runs.",
       specs: [
@@ -194,7 +194,7 @@ window.SITE_CONFIG = {
       price: "₹78,000",
       originalPrice: "₹93,600",
       warranty: "17% OFF",
-      image: "assets/prod-server.jpg",
+      image: "assets/products/RT-BM110-150.jpg",
       shortSpec: "0–3kW · AutoFocus · Focal 100:150 mm",
       description: "Raytools BM110 FC 2D auto-focusing fiber laser cutting head configured with 100:150 optics ratio for fast, clean sheet-metal cutting up to 3kW.",
       specs: [
@@ -214,7 +214,7 @@ window.SITE_CONFIG = {
       price: "₹78,000",
       originalPrice: "₹93,600",
       warranty: "17% OFF",
-      image: "assets/prod-server.jpg",
+      image: "assets/products/RT-BM110-125.jpg",
       shortSpec: "0–3.3kW · AutoFocus · Focal 100:125 mm",
       description: "Raytools BM110 FC 2D auto-focus fiber laser cutting head with 100:125 focal configuration for high-speed thin to medium sheet cutting.",
       specs: [
@@ -234,7 +234,7 @@ window.SITE_CONFIG = {
       price: "₹1,35,000",
       originalPrice: "₹1,62,000",
       warranty: "17% OFF",
-      image: "assets/prod-server.jpg",
+      image: "assets/products/RT-BM111-155.jpg",
       shortSpec: "0–3.3kW · AutoFocus · Focal 100:155 mm",
       description: "Precision Raytools BM111 auto-focusing fiber laser cutting head engineered with sealed optical path, quick-swap lens drawer, and high stability.",
       specs: [
@@ -254,7 +254,7 @@ window.SITE_CONFIG = {
       price: "₹1,35,000",
       originalPrice: "₹1,62,000",
       warranty: "17% OFF",
-      image: "assets/prod-server.jpg",
+      image: "assets/products/RT-BM111-200.jpg",
       shortSpec: "0–3.3kW · AutoFocus · Focal 100:200 mm",
       description: "Raytools BM111 0–3.3kW auto-focusing cutting head with 100:200 long focal configuration suited for thicker plate cutting and clean piercing.",
       specs: [
@@ -274,7 +274,7 @@ window.SITE_CONFIG = {
       price: "₹1,55,000",
       originalPrice: "₹1,86,000",
       warranty: "17% OFF",
-      image: "assets/prod-server.jpg",
+      image: "assets/products/RT-BM06K.jpg",
       shortSpec: "0–6kW High-Power · Focal 100:200 mm",
       description: "Industrial Raytools BM06K fiber laser cutting head rated up to 6kW with high-power cooling channels, multi-protective lenses, and precision autofocus.",
       specs: [
@@ -294,7 +294,7 @@ window.SITE_CONFIG = {
       price: "₹50,000",
       originalPrice: "₹60,000",
       warranty: "17% OFF",
-      image: "assets/prod-server.jpg",
+      image: "assets/products/WSX-KC15.jpg",
       shortSpec: "0–2kW · Compact Sealed Head · Cost-Effective",
       description: "Compact and dependable WSX KC15 fiber laser cutting head built for 0–2kW machines with straightforward maintenance and sharp cutting accuracy.",
       specs: [
@@ -314,7 +314,7 @@ window.SITE_CONFIG = {
       price: "₹78,000",
       originalPrice: "₹93,600",
       warranty: "17% OFF",
-      image: "assets/prod-server.jpg",
+      image: "assets/products/WSX-NC30E-125.jpg",
       shortSpec: "0–3kW · AutoFocus · Focal 100:125 mm",
       description: "WSX NC30E auto-focus fiber laser cutting head featuring fast motorized focusing, drawer-type protective lens housing, and 100:125 optics ratio.",
       specs: [
@@ -334,7 +334,7 @@ window.SITE_CONFIG = {
       price: "₹78,000",
       originalPrice: "₹93,600",
       warranty: "17% OFF",
-      image: "assets/prod-server.jpg",
+      image: "assets/products/WSX-NC30E-150.jpg",
       shortSpec: "0–3kW · AutoFocus · Focal 100:150 mm",
       description: "WSX NC30E auto-focus fiber laser cutting head configured with 100:150 focal length for versatile metal fabrication up to 3kW.",
       specs: [
@@ -354,7 +354,7 @@ window.SITE_CONFIG = {
       price: "₹1,50,000",
       originalPrice: "₹1,80,000",
       warranty: "17% OFF",
-      image: "assets/prod-server.jpg",
+      image: "assets/products/WSX-NC63A.jpg",
       shortSpec: "0–6kW High-Power · Heavy-Duty Auto Focus",
       description: "WSX NC63A heavy-duty fiber laser cutting head rated for up to 6kW laser sources with superior cooling and multiple protective glass shields.",
       specs: [
@@ -376,7 +376,7 @@ window.SITE_CONFIG = {
       price: "₹8,500",
       originalPrice: "₹10,200",
       warranty: "17% OFF",
-      image: "assets/gallery-lab.jpg",
+      image: "assets/products/CAP-RC-3KW.jpg",
       shortSpec: "0–3kW Raycus QBH Quartz Protective Cap",
       description: "Precision replacement QBH quartz protective cap engineered for 0–3kW Raycus fiber laser sources to safeguard the fiber output crystal from dust and burns.",
       specs: [
@@ -395,7 +395,7 @@ window.SITE_CONFIG = {
       price: "₹10,000",
       originalPrice: "₹12,000",
       warranty: "17% OFF",
-      image: "assets/gallery-lab.jpg",
+      image: "assets/products/CAP-RC-6KW.jpg",
       shortSpec: "0–6kW Raycus QBH Quartz Protective Cap",
       description: "High-power quartz protective cap built for 0–6kW Raycus fiber laser sources ensuring reliable beam transmission and clean output protection.",
       specs: [
@@ -414,7 +414,7 @@ window.SITE_CONFIG = {
       price: "₹15,000",
       originalPrice: "₹18,000",
       warranty: "17% OFF",
-      image: "assets/gallery-lab.jpg",
+      image: "assets/products/CAP-RC-15KW.jpg",
       shortSpec: "12–15kW High-Power Raycus Protective Cap",
       description: "Ultra-high-power replacement protective cap designed for 12–15kW Raycus fiber laser cutting sources.",
       specs: [
@@ -435,7 +435,7 @@ window.SITE_CONFIG = {
       price: "₹5,000",
       originalPrice: "₹6,000",
       warranty: "17% OFF",
-      image: "assets/gallery-lab.jpg",
+      image: "assets/products/ASM-NC30E-D30F100.jpg",
       shortSpec: "WSX NC30E · Diameter 30mm · Focal 100mm",
       description: "Ready-to-mount collimating lens assembly for WSX NC30E fiber laser cutting heads — precision-sealed for quick, dust-free optical replacement.",
       specs: [
@@ -453,7 +453,7 @@ window.SITE_CONFIG = {
       price: "₹5,000",
       originalPrice: "₹6,000",
       warranty: "17% OFF",
-      image: "assets/gallery-lab.jpg",
+      image: "assets/products/ASM-NC30E-D30F150.jpg",
       shortSpec: "WSX NC30E · Diameter 30mm · Focal 150mm",
       description: "Complete focus lens assembly cartridge for WSX NC30E cutting heads providing sharp beam convergence and easy swap maintenance.",
       specs: [
@@ -471,7 +471,7 @@ window.SITE_CONFIG = {
       price: "₹2,800",
       originalPrice: "₹3,360",
       warranty: "17% OFF",
-      image: "assets/gallery-lab.jpg",
+      image: "assets/products/CL-D30F100.jpg",
       shortSpec: "Diameter 30mm · Focal 100mm · 1064nm",
       description: "Precision optical-grade quartz collimating lens D30F100 with low-absorption AR coating for stable fiber beam alignment.",
       specs: [
@@ -489,7 +489,7 @@ window.SITE_CONFIG = {
       price: "₹11,500",
       originalPrice: "₹13,800",
       warranty: "17% OFF",
-      image: "assets/gallery-lab.jpg",
+      image: "assets/products/CL-D37F100.jpg",
       shortSpec: "Diameter 37mm · Focal 100mm · High-Power",
       description: "Large-aperture high-power D37F100 collimating lens engineered for minimal thermal focus shift in demanding fiber laser cutting heads.",
       specs: [
@@ -507,7 +507,7 @@ window.SITE_CONFIG = {
       price: "₹2,800",
       originalPrice: "₹3,360",
       warranty: "17% OFF",
-      image: "assets/gallery-lab.jpg",
+      image: "assets/products/FL-D30F125.jpg",
       shortSpec: "Diameter 30mm · Focal 125mm · 1064nm",
       description: "Optical-grade D30F125 focus lens delivering crisp spot size and fast cutting speeds across thin and medium gauge sheets.",
       specs: [
@@ -525,7 +525,7 @@ window.SITE_CONFIG = {
       price: "₹2,800",
       originalPrice: "₹3,360",
       warranty: "17% OFF",
-      image: "assets/gallery-lab.jpg",
+      image: "assets/products/FL-D30F155.jpg",
       shortSpec: "Diameter 30mm · Focal 155mm · 1064nm",
       description: "Precision D30F155 focusing lens offering balanced depth of focus and smooth edge finish for general industrial cutting.",
       specs: [
@@ -543,7 +543,7 @@ window.SITE_CONFIG = {
       price: "₹11,500",
       originalPrice: "₹13,800",
       warranty: "17% OFF",
-      image: "assets/gallery-lab.jpg",
+      image: "assets/products/FL-D37F200.jpg",
       shortSpec: "Diameter 37mm · Focal 200mm · High-Power",
       description: "High-power D37F200 focusing lens engineered for thick-plate cutting with superior thermal stability and low optical loss.",
       specs: [
@@ -563,7 +563,7 @@ window.SITE_CONFIG = {
       price: "₹200",
       originalPrice: "₹238",
       warranty: "16% OFF",
-      image: "assets/gallery-lab.jpg",
+      image: "assets/products/PL-24.9-1.5.jpg",
       shortSpec: "24.9 × 1.5 mm · AR Coated · 1064nm",
       description: "Fused-silica protective window 24.9×1.5 mm compatible with Raytools BT240S, BM109, BM110, and BM111 cutting heads.",
       specs: [
@@ -581,7 +581,7 @@ window.SITE_CONFIG = {
       price: "₹200",
       originalPrice: "₹238",
       warranty: "16% OFF",
-      image: "assets/gallery-lab.jpg",
+      image: "assets/products/PL-27.9-4.1.jpg",
       shortSpec: "27.9 × 4.1 mm · High Transmittance",
       description: "Laser protective window 27.9×4.1 mm engineered for BM111, BM110, and BT240S fiber laser cutting heads.",
       specs: [
@@ -599,7 +599,7 @@ window.SITE_CONFIG = {
       price: "₹200",
       originalPrice: "₹238",
       warranty: "16% OFF",
-      image: "assets/gallery-lab.jpg",
+      image: "assets/products/PL-30-5.jpg",
       shortSpec: "30 × 5 mm · 1064nm Fiber Cutting Window",
       description: "Standard 30×5 mm AR-coated laser cutting protective glass window shielding internal focusing lenses from spatter and debris.",
       specs: [
@@ -616,7 +616,7 @@ window.SITE_CONFIG = {
       price: "₹200",
       originalPrice: "₹238",
       warranty: "16% OFF",
-      image: "assets/gallery-lab.jpg",
+      image: "assets/products/PL-22.35-4.1.jpg",
       shortSpec: "22.35 × 4.1 mm · Quartz AR-Coated",
       description: "Precision 22.35×4.1 mm fiber laser protective window coated for high damage threshold and minimal beam loss.",
       specs: [
@@ -633,7 +633,7 @@ window.SITE_CONFIG = {
       price: "₹200",
       originalPrice: "₹236",
       warranty: "15% OFF",
-      image: "assets/gallery-lab.jpg",
+      image: "assets/products/PL-34-5-10K.jpg",
       shortSpec: "34 × 5 mm · Rated up to 10kW",
       description: "34×5 mm AR-coated 1064nm fiber laser protective lens suitable for cutting heads up to 10000W.",
       specs: [
@@ -651,7 +651,7 @@ window.SITE_CONFIG = {
       price: "₹230",
       originalPrice: "₹272",
       warranty: "15% OFF",
-      image: "assets/gallery-lab.jpg",
+      image: "assets/products/PL-34-5-15K.jpg",
       shortSpec: "34 × 5 mm · Rated up to 15kW",
       description: "High-grade 34×5 mm quartz protective window engineered for up to 15000W 1064nm fiber cutting heads.",
       specs: [
@@ -669,7 +669,7 @@ window.SITE_CONFIG = {
       price: "₹430",
       originalPrice: "₹516",
       warranty: "17% OFF",
-      image: "assets/gallery-lab.jpg",
+      image: "assets/products/PL-34-5-30K.jpg",
       shortSpec: "34 × 5 mm · Ultra High-Power 30kW",
       description: "Ultra-low-absorption 34×5 mm protective lens rated for high-power cutting heads up to 30000W.",
       specs: [
@@ -687,7 +687,7 @@ window.SITE_CONFIG = {
       price: "₹310",
       originalPrice: "₹348",
       warranty: "11% OFF",
-      image: "assets/gallery-lab.jpg",
+      image: "assets/products/PL-37-7-10K.jpg",
       shortSpec: "37 × 7 mm · Rated up to 10kW",
       description: "Heavy-duty 37×7 mm protective lens engineered for 1064nm high-power cutting heads up to 10000W.",
       specs: [
@@ -705,7 +705,7 @@ window.SITE_CONFIG = {
       price: "₹350",
       originalPrice: "₹408",
       warranty: "14% OFF",
-      image: "assets/gallery-lab.jpg",
+      image: "assets/products/PL-37-7-20K.jpg",
       shortSpec: "37 × 7 mm · Rated up to 20kW",
       description: "High-damage-threshold 37×7 mm quartz window for fiber laser cutting heads up to 20000W.",
       specs: [
@@ -723,7 +723,7 @@ window.SITE_CONFIG = {
       price: "₹450",
       originalPrice: "₹560",
       warranty: "20% OFF",
-      image: "assets/gallery-lab.jpg",
+      image: "assets/products/PL-37-7-30K.jpg",
       shortSpec: "37 × 7 mm · Ultra High-Power 30kW",
       description: "Flagship 37×7 mm ultra-high-power AR-coated protective glass for cutting systems up to 30000W.",
       specs: [
@@ -741,7 +741,7 @@ window.SITE_CONFIG = {
       price: "₹180",
       originalPrice: "₹210",
       warranty: "14% OFF",
-      image: "assets/gallery-lab.jpg",
+      image: "assets/products/PL-W-20-3.jpg",
       shortSpec: "20 × 3 mm · Handheld Welding Head",
       description: "Compact 20×3 mm protective glass window designed for handheld fiber laser welding heads.",
       specs: [
@@ -759,7 +759,7 @@ window.SITE_CONFIG = {
       price: "₹180",
       originalPrice: "₹210",
       warranty: "14% OFF",
-      image: "assets/gallery-lab.jpg",
+      image: "assets/products/PL-W-20-2.jpg",
       shortSpec: "20 × 2 mm · Handheld Welding Head",
       description: "High-transmittance 20×2 mm protective lens for handheld fiber laser welding guns.",
       specs: [
@@ -777,7 +777,7 @@ window.SITE_CONFIG = {
       price: "₹180",
       originalPrice: "₹210",
       warranty: "14% OFF",
-      image: "assets/gallery-lab.jpg",
+      image: "assets/products/PL-W-18-2.jpg",
       shortSpec: "18 × 2 mm · Handheld Welding Head",
       description: "Replacement 18×2 mm AR-coated protective lens tailored for compact fiber laser welding heads.",
       specs: [
@@ -797,7 +797,7 @@ window.SITE_CONFIG = {
       price: "₹200",
       originalPrice: "₹238",
       warranty: "16% OFF",
-      image: "assets/gallery-lab.jpg",
+      image: "assets/products/NZ-D28-SGL.jpg",
       shortSpec: "Sizes: 1.0 / 1.2 / 1.5 / 2.0 / 2.5 / 3.0 / 4.0 mm",
       description: "Precision D28 single-layer copper cutting nozzles for nitrogen & air cutting of stainless steel and aluminum. All orifice diameters available.",
       specs: [
@@ -815,7 +815,7 @@ window.SITE_CONFIG = {
       price: "₹210",
       originalPrice: "₹248",
       warranty: "15% OFF",
-      image: "assets/gallery-lab.jpg",
+      image: "assets/products/NZ-D28-DBL.jpg",
       shortSpec: "Sizes: 1.2 / 1.5 / 2.0 / 2.5 / 3.0 mm",
       description: "D28 double-layer laser cutting nozzles built for high-speed oxygen cutting of mild steel with smooth, clean gas flow.",
       specs: [
@@ -833,7 +833,7 @@ window.SITE_CONFIG = {
       price: "₹210",
       originalPrice: "₹248",
       warranty: "15% OFF",
-      image: "assets/gallery-lab.jpg",
+      image: "assets/products/NZ-D32-DBL.jpg",
       shortSpec: "Sizes: 1.0 / 1.2 / 1.5 / 2.0 / 2.5 / 3.0 / 4.0 / 4.5 / 5.0 mm",
       description: "Heavy-duty D32 double-layer copper nozzles for high-power oxygen cutting across thin to thick steel plates.",
       specs: [
@@ -851,7 +851,7 @@ window.SITE_CONFIG = {
       price: "₹200",
       originalPrice: "₹238",
       warranty: "16% OFF",
-      image: "assets/gallery-lab.jpg",
+      image: "assets/products/CR-D28.jpg",
       shortSpec: "D28 Fiber Laser Cutting Head Ceramic Body",
       description: "High-density thermal-shock-resistant D28 ceramic ring providing accurate capacitive height signal transfer.",
       specs: [
@@ -869,7 +869,7 @@ window.SITE_CONFIG = {
       price: "₹200",
       originalPrice: "₹238",
       warranty: "16% OFF",
-      image: "assets/gallery-lab.jpg",
+      image: "assets/products/CR-D32.jpg",
       shortSpec: "D32 Fiber Laser Cutting Head Ceramic Body",
       description: "Precision D32 ceramic ring nozzle holder engineered for stable stand-off sensing and collision protection.",
       specs: [
@@ -887,7 +887,7 @@ window.SITE_CONFIG = {
       price: "₹780",
       originalPrice: "₹936",
       warranty: "17% OFF",
-      image: "assets/prod-workstation.jpg",
+      image: "assets/products/SC-QUICK-PLUG.jpg",
       shortSpec: "Shielded Height Sensor Cable · Quick-Plug Thread",
       description: "Low-noise coaxial sensing line with quick-plug threaded connector linking the cutting head ceramic ring to the capacitive height amplifier.",
       specs: [
@@ -905,7 +905,7 @@ window.SITE_CONFIG = {
       price: "₹300",
       originalPrice: "₹360",
       warranty: "17% OFF",
-      image: "assets/gallery-lab.jpg",
+      image: "assets/products/TOOL-SWAB.jpg",
       shortSpec: "Lint-Free Cleanroom Swab for Laser Optics",
       description: "Precision low-residue cleaning swabs designed to safely clean protective windows, focus lenses, and collimating optics without scratching AR coatings.",
       specs: [

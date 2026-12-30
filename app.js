@@ -18,6 +18,9 @@
     return `https://wa.me/${digits}?text=${encodeURIComponent(text)}`;
   };
 
+  const buildGmailUrl = (subject, body) =>
+    `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(cfg.contact.email)}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
   /* ------------------------------------------------------------------------
    * 1. Bind global text & contact links from config.js
    * --------------------------------------------------------------------- */
@@ -160,6 +163,9 @@
     dialogSku.textContent = `SKU // ${product.id}  ·  ${product.grade}`;
     const waText = `Hi ${cfg.brand.fullName}! I'm interested in ${product.title} (${product.id}, listed at ${product.price}). Is it available?`;
 
+    const emailSubject = `Product Enquiry: ${product.title} (${product.id})`;
+    const emailBody = `Hi ${cfg.brand.fullName},\n\nI'm interested in:\nProduct: ${product.title}\nSKU: ${product.id}\nListed Price: ${product.price}\n\nPlease share stock availability, best price, and delivery details.\n\nThanks,`;
+
     dialogBody.innerHTML = `
       <div class="dialog-grid">
         <div>
@@ -190,9 +196,10 @@
             </tbody>
           </table>
           <div class="dialog-actions">
+            <a class="btn btn-primary" href="${esc(buildGmailUrl(emailSubject, emailBody))}" target="_blank" rel="noopener">SEND VIA GMAIL</a>
             <a class="btn btn-whatsapp" href="${esc(buildWhatsAppUrl(waText))}" target="_blank" rel="noopener">ASK ON WHATSAPP</a>
-            <button type="button" class="btn btn-primary" id="dialog-quote-btn">REQUEST QUOTE</button>
           </div>
+          <button type="button" class="btn btn-outline btn-block btn-sm" id="dialog-quote-btn" style="margin-top:10px;">FILL QUOTE FORM</button>
         </div>
       </div>`;
 
@@ -401,6 +408,7 @@
    * --------------------------------------------------------------------- */
   const form = document.getElementById("quote-form");
   const statusEl = document.getElementById("form-status");
+  const waBtn = document.getElementById("btn-send-whatsapp");
   const copyBtn = document.getElementById("btn-copy-summary");
 
   const collectAndValidate = () => {
@@ -427,23 +435,25 @@
       return null;
     }
 
+    const requestType = type.value;
     const summary = [
       `New Enquiry — ${cfg.brand.fullName}`,
       `Name: ${name.value.trim()}`,
       `Phone: ${phone.value.trim()}`,
-      `Request: ${type.value}`,
+      `Request: ${requestType}`,
       device.value.trim() ? `Machine/Model: ${device.value.trim()}` : null,
       `Details: ${message.value.trim()}`
     ]
       .filter(Boolean)
       .join("\n");
 
-    return { summary, name: name.value.trim() };
+    const subject = `RE-ENGINE Enquiry: ${requestType}${device.value.trim() ? ` (${device.value.trim()})` : ""}`;
+    return { summary, subject, name: name.value.trim() };
   };
 
-  const showStatus = (text) => {
+  const showStatus = (htmlText) => {
     if (!statusEl) return;
-    statusEl.textContent = text;
+    statusEl.innerHTML = htmlText;
     statusEl.hidden = false;
   };
 
@@ -458,9 +468,20 @@
     const data = collectAndValidate();
     if (!data) return;
 
-    const url = buildWhatsAppUrl(data.summary);
-    window.open(url, "_blank", "noopener");
-    showStatus(`Thanks ${data.name}! Your pre-filled WhatsApp enquiry is ready. If it didn't open automatically, click "Copy Enquiry Text" and send it to ${cfg.contact.phoneDisplay}.`);
+    const gmailUrl = buildGmailUrl(data.subject, data.summary);
+    const mailtoUrl = `mailto:${cfg.contact.email}?subject=${encodeURIComponent(data.subject)}&body=${encodeURIComponent(data.summary)}`;
+    window.open(gmailUrl, "_blank", "noopener");
+    showStatus(
+      `Thanks ${esc(data.name)}! Gmail opened with your message ready to send to <strong>${esc(cfg.contact.email)}</strong>. ` +
+      `Prefer a mail app? <a href="${esc(mailtoUrl)}" style="color:var(--accent);text-decoration:underline;">Open default mail app</a>.`
+    );
+  });
+
+  waBtn?.addEventListener("click", () => {
+    const data = collectAndValidate();
+    if (!data) return;
+    window.open(buildWhatsAppUrl(data.summary), "_blank", "noopener");
+    showStatus(`Thanks ${esc(data.name)}! WhatsApp opened with your enquiry addressed to <strong>${esc(cfg.contact.phoneDisplay)}</strong>.`);
   });
 
   copyBtn?.addEventListener("click", async () => {
@@ -468,9 +489,9 @@
     if (!data) return;
     try {
       await navigator.clipboard.writeText(data.summary);
-      showStatus(`Enquiry text copied! Paste it into WhatsApp or email ${cfg.contact.email}.`);
+      showStatus(`Enquiry text copied! Paste it into Gmail (<strong>${esc(cfg.contact.email)}</strong>) or WhatsApp.`);
     } catch {
-      showStatus(`Could not auto-copy. Please select and copy from WhatsApp or contact ${cfg.contact.phoneDisplay}.`);
+      showStatus(`Could not auto-copy. Please send directly to <strong>${esc(cfg.contact.email)}</strong> or ${esc(cfg.contact.phoneDisplay)}.`);
     }
   });
 

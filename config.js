@@ -27,7 +27,7 @@ window.SITE_CONFIG = {
     phoneHref: "+919784922764",
     // Digits only with country code (no + or spaces) for WhatsApp links
     whatsappNumber: "919784922764",
-    email: "sales@re-engine.example",
+    email: "reeniginesolution@gmail.com",
     addressLine1: "Plot 14, Industrial Automation Area",
     addressLine2: "Your City, State — 302001",
     hours: "Mon – Sat  ·  10:00 AM – 8:00 PM",

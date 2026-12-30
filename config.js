@@ -17,9 +17,9 @@ window.SITE_CONFIG = {
     heroLine2: "UPGRADE.",
     heroLine3: "MODERNIZE.",
     estYear: "2026",
-    regionTag: "WORKSHOP + PAN-INDIA SUPPORT",
-    coordinates: "26.9124° N, 75.7873° E",
-    footerNote: "Sample contact details & prices shown — send your real details to update config.js anytime."
+    regionTag: "PAN-INDIA SUPPORT & DISPATCH",
+    coordinates: "",
+    footerNote: "RE-ENGINE — Laser and Automation Solutions."
   },
 
   contact: {
@@ -28,10 +28,10 @@ window.SITE_CONFIG = {
     // Digits only with country code (no + or spaces) for WhatsApp links
     whatsappNumber: "919784922764",
     email: "reeniginesolution@gmail.com",
-    addressLine1: "Plot 14, Industrial Automation Area",
-    addressLine2: "Your City, State — 302001",
+    addressLine1: "",
+    addressLine2: "",
     hours: "Mon – Sat  ·  10:00 AM – 8:00 PM",
-    mapsUrl: "https://maps.google.com/",
+    mapsUrl: "",
     instagramUrl: "#",
     youtubeUrl: "#"
   },

@@ -447,7 +447,7 @@
       .filter(Boolean)
       .join("\n");
 
-    const subject = `RE-ENGINE Enquiry: ${requestType}${device.value.trim() ? ` (${device.value.trim()})` : ""}`;
+    const subject = `${cfg.brand.name} Enquiry: ${requestType}${device.value.trim() ? ` (${device.value.trim()})` : ""}`;
     return { summary, subject, name: name.value.trim() };
   };
 

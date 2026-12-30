@@ -8,10 +8,10 @@
  */
 window.SITE_CONFIG = {
   brand: {
-    name: "RE-ENGINE",
-    subName: "LASER & AUTOMATION",
-    fullName: "RE-ENGINE Laser and Automation Solutions",
-    tagline: "Certified refurbished laser machines, industrial automation repair, PLC/servo diagnostics, and precision machine rebuilds — calibrated, stress-tested, and backed by warranty.",
+    name: "REENIGINE",
+    subName: "AUTOMATION & LASER",
+    fullName: "REENIGINE Automation & Laser Solutions",
+    tagline: "Certified refurbished laser machines, industrial automation repair, PLC/HMI automation, CNC upgradation, and genuine laser parts — calibrated, tested, and supported across India.",
     heroKicker: "REVIVE  ·  UPGRADE  ·  MODERNIZE",
     heroLine1: "REVIVE.",
     heroLine2: "UPGRADE.",
@@ -19,7 +19,7 @@ window.SITE_CONFIG = {
     estYear: "2026",
     regionTag: "PAN-INDIA SUPPORT & DISPATCH",
     coordinates: "",
-    footerNote: "RE-ENGINE — Laser and Automation Solutions."
+    footerNote: "REENIGINE — Automation & Laser Solutions."
   },
 
   contact: {
